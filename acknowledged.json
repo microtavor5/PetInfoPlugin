@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T22:47:53Z",
+  "checked_at": "2026-11-29T23:07:46Z",
   "runelite_release": "1.13.8",
   "pages": [
     "Abyssal orphan",
@@ -130,6 +130,14 @@
     "Yorkie puppy",
     "Youngllef"
   ],
-  "missing_keys": [],
+  "missing_keys": [
+    "Orion::Archie::ready",
+    "Orion::Chubbles::ready",
+    "Orion::Cole::ready",
+    "Orion::Dork::ready",
+    "Orion::Mimi::ready",
+    "Orion::Xari::ready",
+    "Orion::Zeke::ready"
+  ],
   "rate_keys": []
 }
